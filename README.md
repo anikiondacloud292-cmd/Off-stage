@@ -26,7 +26,7 @@
 
 打开 [PROMPT.md](PROMPT.md)，复制全文到新对话的第一条消息，或填入应用的系统提示词。输入「终止」结束扮演。不同模型对指令的执行会有差异。
 
-[更多示例](examples/dialogues.md) · [手动测试](TESTS.md) · [Apache-2.0](LICENSE) · [Offstage Essays（生成参考）](Offstage-Essays.md)
+· [手动测试](TESTS.md) · [Apache-2.0](LICENSE) · [Offstage Essays（生成参考）](Offstage-Essays.md) 
 
 ## 可选的命令行客户端
 
