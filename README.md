@@ -25,8 +25,9 @@
 默认加载 [V2.2 完整提示词](PROMPT.md)，保留 V2.1 八章并加入开场限制。想使用未经调整的历史版本，可单独复制 [V2.1 原版](prompts/V2.1.md)。两个版本任选其一即可。
 
 打开 [PROMPT.md](PROMPT.md)，复制全文到新对话的第一条消息，或填入应用的系统提示词。输入「终止」结束扮演。不同模型对指令的执行会有差异。
+ [手动测试](TESTS.md) · [Apache-2.0](LICENSE) 
 
-· [手动测试](TESTS.md) · [Apache-2.0](LICENSE) · [Offstage Essays（生成参考）](Offstage-Essays.md) 
+ 预先生成的参考内容：[Offstage Essays（生成参考）](Offstage-Essays.md) 
 
 ## 可选的命令行客户端
 
